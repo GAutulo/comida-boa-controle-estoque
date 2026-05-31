@@ -1,0 +1,11 @@
+C:\Users\guilh\Downloads\comida-boa-controle-estoque\bin\Debug\Database\script_banco.sql
+C:\Users\guilh\Downloads\comida-boa-controle-estoque\bin\Debug\Database\restaurante.db
+C:\Users\guilh\Downloads\comida-boa-controle-estoque\bin\Debug\RestauranteCompras.exe.config
+C:\Users\guilh\Downloads\comida-boa-controle-estoque\bin\Debug\RestauranteCompras.exe
+C:\Users\guilh\Downloads\comida-boa-controle-estoque\bin\Debug\RestauranteCompras.pdb
+C:\Users\guilh\Downloads\comida-boa-controle-estoque\bin\Debug\System.Data.SQLite.dll
+C:\Users\guilh\Downloads\comida-boa-controle-estoque\obj\Debug\RestauranteCompras.csproj.AssemblyReference.cache
+C:\Users\guilh\Downloads\comida-boa-controle-estoque\obj\Debug\RestauranteCompras.csproj.CoreCompileInputs.cache
+C:\Users\guilh\Downloads\comida-boa-controle-estoque\obj\Debug\Restaura.818679A1.Up2Date
+C:\Users\guilh\Downloads\comida-boa-controle-estoque\obj\Debug\RestauranteCompras.exe
+C:\Users\guilh\Downloads\comida-boa-controle-estoque\obj\Debug\RestauranteCompras.pdb
